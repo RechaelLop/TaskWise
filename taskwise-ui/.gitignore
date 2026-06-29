@@ -1,0 +1,37 @@
+
+@"
+# Dependencies
+node_modules/
+taskwise-ui/node_modules/
+package-lock.json
+
+# Build files
+build/
+dist/
+*.exe
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# System folders
+Desktop/
+Documents/
+Downloads/
+AppData/
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
